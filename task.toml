@@ -1,0 +1,21 @@
+[metadata]
+name = "constrained-economic-dispatch"
+version = "1.0"
+description = "Solve a constrained minimum-cost electricity generation dispatch problem."
+
+[verifier]
+entrypoint = "tests/test.sh"
+timeout_sec = 30
+network_mode = "none"
+
+[agent]
+timeout_sec = 7200
+network_mode = "none"
+
+[environment]
+dockerfile = "environment/Dockerfile"
+cpus = 2
+memory_mb = 512
+storage_mb = 1024
+gpus = 0
+network_mode = "none"

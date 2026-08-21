@@ -1,0 +1,23 @@
+{
+  "demand_mw": 500,
+  "generators": [
+    {
+      "name": "hydro_1",
+      "min_mw": 50,
+      "max_mw": 250,
+      "cost_per_mwh": 10
+    },
+    {
+      "name": "geothermal_1",
+      "min_mw": 100,
+      "max_mw": 200,
+      "cost_per_mwh": 15
+    },
+    {
+      "name": "thermal_1",
+      "min_mw": 0,
+      "max_mw": 300,
+      "cost_per_mwh": 40
+    }
+  ]
+}
